@@ -1,0 +1,196 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* עיצוב מערכת יוקרתי לחנות בגדי גברים
+כל הצבעים חייבים להיות HSL.
+*/
+
+@layer base {
+  :root {
+    /* צבעי בסיס */
+    --background: 0 0% 98%;
+    --foreground: 220 15% 5%;
+
+    /* כרטיסים */
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 5%;
+
+    /* פופאוברים */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 5%;
+
+    /* צבעי מותג יוקרתיים */
+    --primary: 220 100% 2%; /* שחור עמוק */
+    --primary-foreground: 0 0% 98%;
+
+    /* זהב יוקרתי */
+    --gold: 45 85% 55%;
+    --gold-foreground: 220 15% 5%;
+
+    /* משני - אפור יוקרתי */
+    --secondary: 220 10% 95%;
+    --secondary-foreground: 220 15% 5%;
+
+    /* מותן */
+    --muted: 220 10% 96%;
+    --muted-foreground: 220 8% 45%;
+
+    /* הדגשה */
+    --accent: 220 10% 92%;
+    --accent-foreground: 220 15% 5%;
+
+    /* הרסני */
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* גבולות */
+    --border: 220 10% 90%;
+    --input: 220 10% 90%;
+    --ring: 45 85% 55%; /* זהב לטבעות מיקוד */
+
+    --radius: 0.75rem;
+
+    /* גרדיאנטים יוקרתיים */
+    --gradient-gold: linear-gradient(135deg, hsl(45 85% 55%) 0%, hsl(35 90% 65%) 100%);
+    --gradient-elegant: linear-gradient(135deg, hsl(220 100% 2%) 0%, hsl(220 50% 15%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 10% 98%) 100%);
+
+    /* צללים אלגנטיים */
+    --shadow-luxury: 0 25px 50px -12px hsl(220 100% 2% / 0.15);
+    --shadow-gold-glow: 0 0 30px hsl(45 85% 55% / 0.3);
+    --shadow-card: 0 4px 25px -4px hsl(220 15% 5% / 0.1);
+
+    /* אנימציות */
+    --transition-luxury: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --transition-smooth: all 0.3s ease-in-out;
+
+    /* סיידבר */
+    --sidebar-background: 220 100% 2%;
+    --sidebar-foreground: 220 10% 95%;
+    --sidebar-primary: 45 85% 55%;
+    --sidebar-primary-foreground: 220 15% 5%;
+    --sidebar-accent: 220 50% 8%;
+    --sidebar-accent-foreground: 220 10% 95%;
+    --sidebar-border: 220 50% 10%;
+    --sidebar-ring: 45 85% 55%;
+  }
+
+  .dark {
+    /* מצב כהה יוקרתי */
+    --background: 220 100% 2%;
+    --foreground: 220 10% 95%;
+
+    --card: 220 50% 5%;
+    --card-foreground: 220 10% 95%;
+
+    --popover: 220 50% 5%;
+    --popover-foreground: 220 10% 95%;
+
+    --primary: 45 85% 55%; /* זהב במצב כהה */
+    --primary-foreground: 220 15% 5%;
+
+    --secondary: 220 50% 8%;
+    --secondary-foreground: 220 10% 95%;
+
+    --muted: 220 50% 8%;
+    --muted-foreground: 220 8% 60%;
+
+    --accent: 220 50% 12%;
+    --accent-foreground: 220 10% 95%;
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 220 10% 95%;
+
+    --border: 220 50% 10%;
+    --input: 220 50% 10%;
+    --ring: 45 85% 55%;
+
+    /* גרדיאנטים למצב כהה */
+    --gradient-gold: linear-gradient(135deg, hsl(45 85% 55%) 0%, hsl(35 90% 65%) 100%);
+    --gradient-elegant: linear-gradient(135deg, hsl(220 100% 2%) 0%, hsl(220 50% 8%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(220 100% 2%) 0%, hsl(220 50% 5%) 100%);
+
+    /* צללים למצב כהה */
+    --shadow-luxury: 0 25px 50px -12px hsl(0 0% 0% / 0.8);
+    --shadow-gold-glow: 0 0 40px hsl(45 85% 55% / 0.5);
+    --shadow-card: 0 4px 25px -4px hsl(0 0% 0% / 0.5);
+
+    /* סיידבר */
+    --sidebar-background: 220 100% 2%;
+    --sidebar-foreground: 220 10% 95%;
+    --sidebar-primary: 45 85% 55%;
+    --sidebar-primary-foreground: 220 15% 5%;
+    --sidebar-accent: 220 50% 8%;
+    --sidebar-accent-foreground: 220 10% 95%;
+    --sidebar-border: 220 50% 10%;
+    --sidebar-ring: 45 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "liga" 1, "kern" 1;
+  }
+
+  /* כיתות עזר יוקרתיות */
+  .luxury-gradient {
+    background: var(--gradient-elegant);
+  }
+
+  .gold-gradient {
+    background: var(--gradient-gold);
+  }
+
+  .glass-effect {
+    backdrop-filter: blur(20px);
+    background: hsl(var(--background) / 0.8);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
+
+  .shadow-luxury {
+    box-shadow: var(--shadow-luxury);
+  }
+
+  .shadow-gold-glow {
+    box-shadow: var(--shadow-gold-glow);
+  }
+
+  .transition-luxury {
+    transition: var(--transition-luxury);
+  }
+
+  /* טיפוגרפיה */
+  .heading-luxury {
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+  }
+
+  .text-luxury {
+    font-weight: 400;
+    letter-spacing: 0.005em;
+    line-height: 1.6;
+  }
+
+  /* הדגשות זהב */
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+
+  .bg-gold {
+    background-color: hsl(var(--gold));
+  }
+
+  /* כיתות עזר למחירים */
+  .price-display {
+    font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+}

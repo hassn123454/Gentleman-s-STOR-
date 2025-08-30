@@ -1,0 +1,179 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "suits": "Suits",
+    "watches": "Watches",
+    "perfumes": "Perfumes",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Shopping Cart",
+    "account": "Account",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register"
+  },
+  "common": {
+    "add_to_cart": "Add to Cart",
+    "view_details": "View Details",
+    "price": "Price",
+    "quantity": "Quantity",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free_shipping": "Free Shipping",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "currency": "₪"
+  },
+  "hero": {
+    "title": "Perfect Elegance for the Modern Man",
+    "subtitle": "Discover our luxury collection of suits, watches, and perfumes",
+    "cta": "Explore Collection"
+  },
+  "categories": {
+    "suits": {
+      "title": "Suits",
+      "description": "Luxury suits for every occasion"
+    },
+    "watches": {
+      "title": "Watches",
+      "description": "Designer and luxury timepieces"
+    },
+    "perfumes": {
+      "title": "Perfumes",
+      "description": "Premium fragrances for men"
+    }
+  },
+  "product": {
+    "in_stock": "In Stock",
+    "out_of_stock": "Out of Stock",
+    "new": "New",
+    "sale": "Sale",
+    "description": "Product Description",
+    "features": "Features",
+    "reviews": "Reviews",
+    "related": "Related Products",
+    "size": "Size",
+    "color": "Color",
+    "material": "Material",
+    "brand": "Brand"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continue_shopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "update": "Update",
+    "item": "Item",
+    "items": "Items",
+    "free_shipping_threshold": "Free shipping over ₪500"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shipping_info": "Shipping Information",
+    "payment_info": "Payment Information",
+    "order_summary": "Order Summary",
+    "place_order": "Place Order",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "zip_code": "Zip Code",
+    "country": "Country",
+    "payment_method": "Payment Method",
+    "credit_card": "Credit Card",
+    "paypal": "PayPal",
+    "bank_transfer": "Bank Transfer"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "forgot_password": "Forgot Password?",
+    "reset_password": "Reset Password",
+    "remember_me": "Remember Me",
+    "login_success": "Login successful",
+    "logout_success": "Logout successful",
+    "register_success": "Registration successful"
+  },
+  "profile": {
+    "title": "My Profile",
+    "personal_info": "Personal Information",
+    "order_history": "Order History",
+    "addresses": "Addresses",
+    "preferences": "Preferences",
+    "update_profile": "Update Profile"
+  },
+  "orders": {
+    "title": "My Orders",
+    "order_number": "Order Number",
+    "order_date": "Order Date",
+    "status": "Status",
+    "total": "Total",
+    "view_order": "View Order",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "processing": "Processing",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled"
+  },
+  "admin": {
+    "title": "Administration",
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "orders": "Orders",
+    "analytics": "Analytics",
+    "access_denied": "Access Denied"
+  },
+  "footer": {
+    "about": "About Store",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "newsletter": "Newsletter",
+    "follow_us": "Follow Us",
+    "copyright": "All rights reserved"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have questions? Want personal advice? We're here for you",
+    "contact_info": "Contact Information",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening Hours",
+    "name": "Hassan Al-Tamimi",
+    "phone_number": "0524085823",
+    "email_address": "hasantamimi2022@gmail.com",
+    "address_details": "Jerusalem",
+    "hours_info": "Sun-Thu 9:00-19:00",
+    "send_message": "Send Message",
+    "form_subtitle": "Fill out the form and we'll get back to you as soon as possible",
+    "full_name": "Full Name",
+    "subject": "Subject",
+    "message": "Message",
+    "send_button": "Send Message",
+    "success_title": "Message sent successfully!",
+    "success_description": "We'll get back to you as soon as possible",
+    "faq_title": "Frequently Asked Questions",
+    "store_location": "Store Location",
+    "help_title": "We're here to help",
+    "help_description": "Our professional team is available to help you with any question, from advice on choosing the right product to complete customer service. We believe in personal service and providing solutions tailored to each customer."
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "catalog": "الكتالوج",
+    "suits": "البدلات",
+    "watches": "الساعات",
+    "perfumes": "العطور",
+    "about": "حول",
+    "contact": "اتصل بنا",
+    "cart": "عربة التسوق",
+    "account": "الحساب",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "register": "التسجيل"
+  },
+  "common": {
+    "add_to_cart": "أضف للعربة",
+    "view_details": "عرض التفاصيل",
+    "price": "السعر",
+    "quantity": "الكمية",
+    "total": "المجموع",
+    "subtotal": "المجموع الفرعي",
+    "shipping": "الشحن",
+    "free_shipping": "شحن مجاني",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "loading": "جارٍ التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "currency": "₪"
+  },
+  "hero": {
+    "title": "الأناقة المثالية للرجل العصري",
+    "subtitle": "اكتشف مجموعتنا الفاخرة من البدلات والساعات والعطور",
+    "cta": "استكشف المجموعة"
+  },
+  "categories": {
+    "suits": {
+      "title": "البدلات",
+      "description": "بدلات فاخرة لكل مناسبة"
+    },
+    "watches": {
+      "title": "الساعات",
+      "description": "ساعات مصممة وفاخرة"
+    },
+    "perfumes": {
+      "title": "العطور",
+      "description": "عطور راقية للرجال"
+    }
+  },
+  "product": {
+    "in_stock": "متوفر",
+    "out_of_stock": "غير متوفر",
+    "new": "جديد",
+    "sale": "تخفيض",
+    "description": "وصف المنتج",
+    "features": "المميزات",
+    "reviews": "المراجعات",
+    "related": "منتجات ذات صلة",
+    "size": "المقاس",
+    "color": "اللون",
+    "material": "المادة",
+    "brand": "العلامة التجارية"
+  },
+  "cart": {
+    "title": "عربة التسوق",
+    "empty": "عربة التسوق فارغة",
+    "continue_shopping": "متابعة التسوق",
+    "checkout": "الدفع",
+    "remove": "إزالة",
+    "update": "تحديث",
+    "item": "عنصر",
+    "items": "عناصر",
+    "free_shipping_threshold": "شحن مجاني أكثر من ₪500"
+  },
+  "checkout": {
+    "title": "الدفع",
+    "shipping_info": "معلومات الشحن",
+    "payment_info": "معلومات الدفع",
+    "order_summary": "ملخص الطلب",
+    "place_order": "تأكيد الطلب",
+    "first_name": "الاسم الأول",
+    "last_name": "اسم العائلة",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "address": "العنوان",
+    "city": "المدينة",
+    "zip_code": "الرمز البريدي",
+    "country": "البلد",
+    "payment_method": "طريقة الدفع",
+    "credit_card": "بطاقة ائتمان",
+    "paypal": "PayPal",
+    "bank_transfer": "تحويل بنكي"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "التسجيل",
+    "username": "اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirm_password": "تأكيد كلمة المرور",
+    "forgot_password": "نسيت كلمة المرور؟",
+    "reset_password": "إعادة تعيين كلمة المرور",
+    "remember_me": "تذكرني",
+    "login_success": "تم تسجيل الدخول بنجاح",
+    "logout_success": "تم تسجيل الخروج بنجاح",
+    "register_success": "تم التسجيل بنجاح"
+  },
+  "profile": {
+    "title": "ملفي الشخصي",
+    "personal_info": "المعلومات الشخصية",
+    "order_history": "تاريخ الطلبات",
+    "addresses": "العناوين",
+    "preferences": "التفضيلات",
+    "update_profile": "تحديث الملف الشخصي"
+  },
+  "orders": {
+    "title": "طلباتي",
+    "order_number": "رقم الطلب",
+    "order_date": "تاريخ الطلب",
+    "status": "الحالة",
+    "total": "المجموع",
+    "view_order": "عرض الطلب",
+    "pending": "معلق",
+    "confirmed": "مؤكد",
+    "processing": "قيد المعالجة",
+    "shipped": "تم الشحن",
+    "delivered": "تم التسليم",
+    "cancelled": "ملغي"
+  },
+  "admin": {
+    "title": "الإدارة",
+    "dashboard": "لوحة التحكم",
+    "users": "المستخدمين",
+    "orders": "الطلبات",
+    "analytics": "التحليلات",
+    "access_denied": "الوصول مرفوض"
+  },
+  "footer": {
+    "about": "حول المتجر",
+    "contact": "اتصل بنا",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الخدمة",
+    "newsletter": "النشرة الإخبارية",
+    "follow_us": "تابعنا",
+    "copyright": "جميع الحقوق محفوظة"
+  },
+  "contact": {
+    "title": "اتصل بنا",
+    "subtitle": "هل لديك أسئلة؟ تريد استشارة شخصية؟ نحن هنا من أجلك",
+    "contact_info": "معلومات الاتصال",
+    "address": "العنوان",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "hours": "ساعات العمل",
+    "name": "حسن التميمي",
+    "phone_number": "0524085823",
+    "email_address": "hasantamimi2022@gmail.com",
+    "address_details": "القدس",
+    "hours_info": "الأحد-الخميس 9:00-19:00",
+    "send_message": "إرسال رسالة",
+    "form_subtitle": "املأ النموذج وسنعود إليك في أقرب وقت ممكن",
+    "full_name": "الاسم الكامل",
+    "subject": "الموضوع",
+    "message": "الرسالة",
+    "send_button": "إرسال رسالة",
+    "success_title": "تم إرسال الرسالة بنجاح!",
+    "success_description": "سنعود إليك في أقرب وقت ممكن",
+    "faq_title": "الأسئلة الشائعة",
+    "store_location": "موقع المتجر",
+    "help_title": "نحن هنا للمساعدة",
+    "help_description": "فريقنا المحترف متاح لمساعدتك في أي سؤال، من النصائح حول اختيار المنتج المناسب إلى خدمة العملاء الكاملة. نحن نؤمن بالخدمة الشخصية وتقديم حلول مخصصة لكل عميل."
+  }
+}

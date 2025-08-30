@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "home": "בית",
+    "catalog": "קטלוג",
+    "suits": "חליפות",
+    "watches": "שעונים",
+    "perfumes": "בשמים",
+    "about": "אודות",
+    "contact": "צור קשר",
+    "cart": "עגלת קניות",
+    "account": "חשבון",
+    "login": "התחברות",
+    "logout": "התנתקות",
+    "register": "הרשמה"
+  },
+  "common": {
+    "add_to_cart": "הוסף לעגלה",
+    "view_details": "צפה בפרטים",
+    "price": "מחיר",
+    "quantity": "כמות",
+    "total": "סה\"כ",
+    "subtotal": "סכום ביניים",
+    "shipping": "משלוח",
+    "free_shipping": "משלוח חינם",
+    "save": "שמור",
+    "cancel": "ביטול",
+    "edit": "עריכה",
+    "delete": "מחק",
+    "search": "חיפוש",
+    "filter": "סינון",
+    "sort": "מיון",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה",
+    "currency": "₪"
+  },
+  "hero": {
+    "title": "אלגנטיות מושלמת לגבר המודרני",
+    "subtitle": "גלה את הקולקציה היוקרתית שלנו של חליפות, שעונים ובשמים",
+    "cta": "גלה את הקולקציה"
+  },
+  "categories": {
+    "suits": {
+      "title": "חליפות",
+      "description": "חליפות יוקרתיות לכל אירוע"
+    },
+    "watches": {
+      "title": "שעונים",
+      "description": "שעונים מעוצבים ויוקרתיים"
+    },
+    "perfumes": {
+      "title": "בשמים",
+      "description": "ניחוחות מובחרים לגבר"
+    }
+  },
+  "product": {
+    "in_stock": "במלאי",
+    "out_of_stock": "אזל מהמלאי",
+    "new": "חדש",
+    "sale": "מבצע",
+    "description": "תיאור המוצר",
+    "features": "מאפיינים",
+    "reviews": "ביקורות",
+    "related": "מוצרים קשורים",
+    "size": "מידה",
+    "color": "צבע",
+    "material": "חומר",
+    "brand": "מותג"
+  },
+  "cart": {
+    "title": "עגלת קניות",
+    "empty": "העגלה שלך ריקה",
+    "continue_shopping": "המשך קנייה",
+    "checkout": "תשלום",
+    "remove": "הסר",
+    "update": "עדכן",
+    "item": "פריט",
+    "items": "פריטים",
+    "free_shipping_threshold": "משלוח חינם מעל ₪500"
+  },
+  "checkout": {
+    "title": "תהליך הזמנה",
+    "shipping_info": "פרטי משלוח",
+    "payment_info": "פרטי תשלום",
+    "order_summary": "סיכום הזמנה",
+    "place_order": "בצע הזמנה",
+    "first_name": "שם פרטי",
+    "last_name": "שם משפחה",
+    "email": "אימייל",
+    "phone": "טלפון",
+    "address": "כתובת",
+    "city": "עיר",
+    "zip_code": "מיקוד",
+    "country": "מדינה",
+    "payment_method": "אמצעי תשלום",
+    "credit_card": "כרטיס אשראי",
+    "paypal": "PayPal",
+    "bank_transfer": "העברה בנקאית"
+  },
+  "auth": {
+    "login": "התחברות",
+    "register": "הרשמה",
+    "username": "שם משתמש",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "confirm_password": "אישור סיסמה",
+    "forgot_password": "שכחת סיסמה?",
+    "reset_password": "איפוס סיסמה",
+    "remember_me": "זכור אותי",
+    "login_success": "התחברת בהצלחה",
+    "logout_success": "התנתקת בהצלחה",
+    "register_success": "נרשמת בהצלחה"
+  },
+  "profile": {
+    "title": "פרופיל אישי",
+    "personal_info": "מידע אישי",
+    "order_history": "היסטוריית הזמנות",
+    "addresses": "כתובות",
+    "preferences": "העדפות",
+    "update_profile": "עדכן פרופיל"
+  },
+  "orders": {
+    "title": "ההזמנות שלי",
+    "order_number": "מספר הזמנה",
+    "order_date": "תאריך הזמנה",
+    "status": "סטטוס",
+    "total": "סה\"כ",
+    "view_order": "צפה בהזמנה",
+    "pending": "ממתין",
+    "confirmed": "אושר",
+    "processing": "בעיבוד",
+    "shipped": "נשלח",
+    "delivered": "נמסר",
+    "cancelled": "בוטל"
+  },
+  "admin": {
+    "title": "ניהול",
+    "dashboard": "לוח בקרה",
+    "users": "משתמשים",
+    "orders": "הזמנות",
+    "analytics": "אנליטיקס",
+    "access_denied": "אין הרשאה"
+  },
+  "checkout": {
+    "title": "השלמת רכישה",
+    "shipping_info": "פרטי משלוח",
+    "payment_info": "פרטי תשלום",
+    "order_summary": "סיכום הזמנה",
+    "place_order": "השלם הזמנה",
+    "continue_to_payment": "המשך לתשלום",
+    "confirm_order": "אישור הזמנה",
+    "credit_card": "כרטיס אשראי",
+    "paypal": "PayPal",
+    "bank_transfer": "העברה בנקאית"
+  },
+  "contact": {
+    "title": "צור קשר",
+    "form_title": "שלח הודעה",
+    "name": "שם מלא",
+    "email": "דוא\"ל",
+    "phone": "טלפון",
+    "subject": "נושא",
+    "message": "הודעה",
+    "send": "שלח הודעה",
+    "address": "כתובת",
+    "hours": "שעות פתיחה"
+  },
+  "catalog": {
+    "title": "קטלוג מוצרים",
+    "search_placeholder": "חפש מוצרים...",
+    "no_results": "לא נמצאו מוצרים",
+    "showing_results": "מציג %{count} מוצרים"
+  },
+  "footer": {
+    "about": "אודות החנות",
+    "contact": "צור קשר",
+    "privacy": "מדיניות פרטיות",
+    "terms": "תנאי שימוש",
+    "newsletter": "רשימת תפוצה",
+    "follow_us": "עקבו אחרינו",
+    "copyright": "כל הזכויות שמורות"
+  },
+  "contact": {
+    "title": "צור קשר",
+    "subtitle": "יש לכם שאלות? רוצים ייעוץ אישי? אנחנו כאן בשבילכם",
+    "contact_info": "פרטי התקשרות",
+    "address": "כתובת",
+    "phone": "טלפון",
+    "email": "דוא\"ל",
+    "hours": "שעות פתיחה",
+    "name": "חסן תמימי",
+    "phone_number": "0524085823",
+    "email_address": "hasantamimi2022@gmail.com",
+    "address_details": "ירושלים",
+    "hours_info": "א'-ה' 9:00-19:00",
+    "send_message": "שלח הודעה",
+    "form_subtitle": "מלא את הטופס ונחזור אליך בהקדם האפשרי",
+    "full_name": "שם מלא",
+    "subject": "נושא",
+    "message": "הודעה",
+    "send_button": "שלח הודעה",
+    "success_title": "הודעה נשלחה בהצלחה!",
+    "success_description": "נחזור אליך בהקדם האפשרי",
+    "faq_title": "שאלות נפוצות",
+    "store_location": "מיקום החנות",
+    "help_title": "נשמח לעזור לכם",
+    "help_description": "הצוות המקצועי שלנו זמין לעזור לכם בכל שאלה, החל מייעוץ לבחירת המוצר הנכון ועד לשירות לקוחות מלא. אנחנו מאמינים בשירות אישי ובמתן פתרונות מותאמים לכל לקוח."
+  }
+}
